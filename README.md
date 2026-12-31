@@ -79,16 +79,12 @@ See `README.md` in `smac/pssmac/` for usage.
 
 ## Citation
 
-If you find this repository or the `accSMBO` method useful in your research, please cite:
-
 ```bibtex
 @inproceedings{cheng2019accsmbo,
   title     = {Using Gradient Based Multikernel Gaussian Process and Meta-Acquisition Function to Accelerate SMBO},
   author    = {Cheng, Daning and Zhang, Hanping and Xia, Fen and Li, Shigang and Zhang, Yunquan},
-  booktitle = {2019 IEEE 31st International Conference on Tools with Artificial Intelligence (ICTAI)},
-  pages     = {440--447},
-  year      = {2019},
-  publisher = {IEEE}
+  booktitle = {International Conference on Tools with Artificial Intelligence (ICTAI)},
+  year      = {2019}
 }
 ```
 
