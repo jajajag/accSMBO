@@ -6,7 +6,7 @@
 
 Please refer to the original SMAC [Documentation](https://automl.github.io/SMAC3/) and the [Modification](#modification) section for more details.
 
-## Modification
+## Modifications
 
 Following files have been modified:
 
