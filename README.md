@@ -1,4 +1,4 @@
-# accSMBO
+# Using Gradient Based Multikernel Gaussian Process and Meta-Acquisition Function to Accelerate SMBO
 
 > Forked from [`automl/SMAC3`](https://github.com/automl/SMAC3) (`v0.8.0`) for study and development purposes.
 > The ideas are provided by **Dr. Daning Cheng** and implemented by myself (**Hanping Zhang**).
